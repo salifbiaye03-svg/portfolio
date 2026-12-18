@@ -49,7 +49,6 @@ Ce portfolio rassemble mes projets académiques et personnels, ainsi que les com
 ## Projets
 
 ### Data Analytics
-**Tableau de bord – Suivi des performances d'un laboratoire**
 ### 📊 Tableau de bord – Suivi des performances d'un laboratoire
 
 Conception d'un tableau de bord interactif avec Power BI pour analyser et suivre les performances d'un laboratoire.
