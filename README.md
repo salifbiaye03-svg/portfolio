@@ -50,11 +50,21 @@ Ce portfolio rassemble mes projets académiques et personnels, ainsi que les com
 
 ### Data Analytics
 **Tableau de bord – Suivi des performances d'un laboratoire**
-- Conception d'un tableau de bord interactif avec Power BI.
-- Suivi du personnel, des présences et de l'application des procédures.
-- Transformation des données avec Power Query.
+### 📊 Tableau de bord – Suivi des performances d'un laboratoire
+
+Conception d'un tableau de bord interactif avec Power BI pour analyser et suivre les performances d'un laboratoire.
+
+- Suivi du personnel et des présences.
+- Analyse de l'application des procédures.
 - Création d'indicateurs avec DAX.
-- Projet de démonstration réalisé avec des données entièrement fictives.
+- Transformation et préparation des données avec Power Query.
+- Visualisation des performances à travers trois pages interactives.
+
+**Technologies :** Power BI, Power Query, DAX, Excel.
+
+**Données :** entièrement fictives (projet de démonstration).
+
+🔗 [Consulter le projet et son rapport PDF](https://github.com/salifbiaye03-svg/dashboard-performance-laboratoire)
 
 ### Machine Learning
 **Régression et classification**
